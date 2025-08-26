@@ -10,12 +10,33 @@
     <script src="https://kit.fontawesome.com/42c04c0a9c.js" crossorigin="anonymous"></script>
 
     <style>
+        /* Botão estilizado Instagram */
+        .btn-instagram {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px; /* espaço entre ícone e texto */
+            padding: 10px 20px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+            color: white;
+            text-decoration: none;
+            font-family: fantasy;
+            font-size: 18px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-instagram:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 12px rgba(221, 42, 123, 0.6);
+            color: white; /* garante que não fique sublinhado nem mude de cor */
+        }
+
         /* Títulos responsivos */
         .titulo-responsivo {
             font-size: clamp(22px, 4vw, 50px);
             /* mínimo, adaptável, máximo */
         }
-
+        
         /* Parágrafos responsivos */
         .texto-responsivo {
             font-size: clamp(14px, 3vw, 20px);
@@ -48,6 +69,11 @@
 
         #pedidotexto {
             text-shadow: 2px 2px 5px rgba(204, 88, 88, 0.5);
+
+        }
+
+        a{
+            color: rgb(163, 91, 91);
         }
     </style>
 </head>
@@ -145,10 +171,19 @@
     </div>
 
     <!-- RODAPÉ -->
-    <footer class="bg-dark text-light py-3">
-        <div class="footer-text text-center">
-            POXETINHAS TODOS DIREITOS RESERVADOS ®
+    <footer class="bg-dark text-light text-center py-3">
+
+        <a href="https://www.instagram.com/poxetinhas/" 
+           target="_blank" 
+           class="btn-instagram">
+            <i class="fab fa-instagram"></i>
+            <span style="font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; font-size: larger;">POXETINHAS</span>
+        </a>
+    
+        <div class="footer-text text-center mt-3">
+            POXETINHAS TODOS DIREITOS RESERVADOS ®            
         </div>
+        
     </footer>
 
     <script src="./src/framework/bootstrap-5.3.7-dist/js/bootstrap.bundle.min.js"></script>
